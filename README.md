@@ -33,3 +33,9 @@ Drop SVG/PNG files in `public/logos/` and set `logo: '/logos/your-file.svg'` in 
 shapes as you scroll: network → aerial city → social feed wall → editing timeline → three globes → one globe.
 Each section declares its shape with `data-stage="N"`. three.js is lazy-loaded, only one canvas exists, DPR is
 capped, there is a static fallback without WebGL, and `prefers-reduced-motion` disables the motion.
+
+## Live website & auto-update
+
+- Live: https://teamdelwii.github.io/digital-gonard-site/
+- Code: https://github.com/teamdelwii/digital-gonard-site
+- Run `npm run sync` and keep it open: every saved change is committed and pushed to GitHub ~8 s after you stop editing. GitHub Actions (`.github/workflows/deploy.yml`) then rebuilds and redeploys the site in ~1 minute.
