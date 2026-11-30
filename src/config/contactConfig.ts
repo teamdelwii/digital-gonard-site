@@ -3,12 +3,19 @@
  * Replace the placeholder values with your real handles / number.
  */
 
-/** WhatsApp number in international format, digits only (91 = India). */
-export const WHATSAPP_NUMBER = '910000000000' // TODO: replace with your real number
+/** Main WhatsApp number (nav, footer, membership, Digital Gonard). International format, digits only (91 = India). */
+export const WHATSAPP_NUMBER = '917348381548'
+
+/** Per-brand WhatsApp numbers — used by each brand's package buttons. */
+export const BRAND_WHATSAPP = {
+  'gonda-streets': '917348381548',
+  'digital-gonard': '917348381548',
+  delwii: '919305983085',
+} as const
 
 /** Builds a wa.me link with a prefilled message. */
-export const whatsappLink = (message: string) =>
-  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`
+export const whatsappLink = (message: string, number: string = WHATSAPP_NUMBER) =>
+  `https://wa.me/${number}?text=${encodeURIComponent(message)}`
 
 export const contactConfig = {
   whatsappNumber: WHATSAPP_NUMBER,

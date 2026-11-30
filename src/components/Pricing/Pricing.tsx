@@ -1,7 +1,7 @@
 import { PointerEvent, useRef, useState } from 'react'
 import { pricingConfig } from '../../config/pricingConfig'
 import { siteConfig } from '../../config/siteConfig'
-import { contactConfig, whatsappLink } from '../../config/contactConfig'
+import { BRAND_WHATSAPP, contactConfig, whatsappLink } from '../../config/contactConfig'
 import { useReveal } from '../../lib/useReveal'
 import { SplitText } from '../shared/SplitText'
 import { Monogram } from '../shared/Monogram'
@@ -95,7 +95,7 @@ export const Pricing = () => {
                     </ul>
                     <a
                       className="plan__cta"
-                      href={whatsappLink(contactConfig.messages.plan(`${group.brand} — ${p.name} (${p.price})`))}
+                      href={whatsappLink(contactConfig.messages.plan(`${group.brand} — ${p.name} (${p.price})`), BRAND_WHATSAPP[group.id])}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
