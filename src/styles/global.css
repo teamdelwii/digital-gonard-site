@@ -853,3 +853,39 @@ html, body { overflow-x: clip; }
 
 /* Short screens: the brand links take the space of the hero meta + scroll hint */
 @media (max-height: 880px) { .hero__meta, .scroll-hint { display: none; } }
+
+/* ==========================================================================
+   DELWII SHOWCASE — vertical reels
+   ========================================================================== */
+.showcase { grid-template-columns: repeat(3, 1fr); }
+.showcase .vcard:first-child { grid-row: auto; }
+.showcase .vcard:first-child .vcard__media { aspect-ratio: 9 / 16; height: auto; min-height: 0; }
+.showcase .vcard:nth-child(2) { margin-top: clamp(20px, 6vw, 90px); }
+@media (max-width: 900px) {
+  .showcase { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 74%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; margin-inline: calc(var(--pad) * -1); padding-inline: var(--pad); scrollbar-width: none; }
+  .showcase::-webkit-scrollbar { display: none; }
+  .showcase .vcard { scroll-snap-align: center; }
+  .showcase .vcard:nth-child(2) { margin-top: 0; }
+  .showcase .vcard:first-child .vcard__media { aspect-ratio: 9 / 16; }
+}
+
+/* ==========================================================================
+   TIGHTER SCROLL RHYTHM — less empty space between sections
+   ========================================================================== */
+.section-head { margin-bottom: clamp(28px, 3.5vw, 52px); }
+.center-cta { margin-top: clamp(32px, 4vw, 60px); }
+.streets__fly { height: 180vh; }
+.streets__portfolio { padding-block: clamp(56px, 8vw, 120px) clamp(64px, 9vw, 130px); }
+.dg__intro { padding-top: clamp(80px, 10vw, 150px); padding-bottom: clamp(24px, 4vw, 56px); }
+.dg__scroll { height: 260vh; }
+.dg__outro { padding-block: clamp(56px, 7vw, 110px) clamp(72px, 9vw, 140px); }
+.delwii__intro { padding-block: clamp(80px, 10vw, 150px) clamp(40px, 5vw, 80px); }
+.web__scroll, .edit__scroll { height: 240vh; }
+.delwii__showcase { padding-block: clamp(64px, 8vw, 120px) clamp(72px, 9vw, 140px); }
+.delwii__closing { margin-top: clamp(48px, 6vw, 96px); }
+.pricing { padding-block: clamp(72px, 9vw, 140px); }
+.membership { padding-top: clamp(90px, 10vw, 160px); }
+.merge-wrap { height: 56vh; }
+.flow { padding-block: clamp(64px, 8vw, 120px); }
+.membership__cta { padding-bottom: clamp(90px, 10vw, 150px); }
+@media (max-width: 900px) { .web__scroll, .edit__scroll { height: 200vh; } }

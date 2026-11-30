@@ -205,7 +205,7 @@ export const Delwii = () => {
         </div>
         <div className="showcase">
           {delwiiShowcase.map((p) => (
-            <VideoCard key={p.id} item={p} ratio="16/9" kind={p.kind} meta={p.category} />
+            <VideoCard key={p.id} item={p} ratio="9/16" kind={p.kind} meta={p.category} />
           ))}
         </div>
         <div className="delwii__closing">

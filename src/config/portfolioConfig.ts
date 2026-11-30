@@ -52,36 +52,36 @@ export const gondaStreetsReels: PortfolioItem[] = [
   },
 ]
 
-/** Delwii showcase — horizontal (16:9) work. `src` can be an .mp4 or an image (.webp/.jpg). */
+/** Delwii showcase — vertical (9:16) work. `src` can be an .mp4 or an image (.webp/.jpg). */
 export const delwiiShowcase: (PortfolioItem & { kind: 'video' | 'image'; category: string })[] = [
   {
     id: 'delwii-01',
     label: 'PROJECT 01',
-    title: 'Brand Film',
-    category: 'Commercial',
+    title: 'Gonda Junction — Ek Purana Safar',
+    category: 'Animated Documentary',
     kind: 'video',
-    src: '', // e.g. '/videos/delwii-brand-film.mp4'
-    poster: '',
+    src: '/videos/delwii-gonda-railway.mp4',
+    poster: '/images/delwii-gonda-railway.webp',
     tint: '#1d1d1d',
   },
   {
     id: 'delwii-02',
     label: 'PROJECT 02',
-    title: 'Motion Graphics Promo',
-    category: 'Motion Graphics',
+    title: 'New Pathak Enterprises — RO Reel',
+    category: 'Business Promo Edit',
     kind: 'video',
-    src: '',
-    poster: '',
+    src: '/videos/delwii-pathak-ro.mp4',
+    poster: '/images/delwii-pathak-ro.webp',
     tint: '#16201a',
   },
   {
     id: 'delwii-03',
     label: 'PROJECT 03',
-    title: 'Business Website',
-    category: 'Web Development',
-    kind: 'image',
-    src: '', // e.g. '/images/delwii-website.webp'
-    poster: '',
+    title: 'Gonda Series — Ep. 01',
+    category: 'Reel Edit · Motion Graphics',
+    kind: 'video',
+    src: '/videos/delwii-gonda-series.mp4',
+    poster: '/images/delwii-gonda-series.webp',
     tint: '#1a1a22',
   },
 ]
