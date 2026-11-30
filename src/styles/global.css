@@ -889,3 +889,10 @@ html, body { overflow-x: clip; }
 .flow { padding-block: clamp(64px, 8vw, 120px); }
 .membership__cta { padding-bottom: clamp(90px, 10vw, 150px); }
 @media (max-width: 900px) { .web__scroll, .edit__scroll { height: 200vh; } }
+
+/* Instagram reel embeds (Gonda Streets) */
+.vcard--ig .vcard__media { position: relative; background: #fff; }
+.vcard--ig .vcard__media > .ph { position: absolute; inset: 0; z-index: 1; }
+.vcard--ig iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+.vcard__ig-link { color: var(--muted); transition: color 0.3s; }
+.vcard__ig-link:hover { color: var(--lime); }

@@ -8,6 +8,7 @@ import { prefersReducedMotion } from '../../lib/env'
 import { SplitText } from '../shared/SplitText'
 import { CTAButton } from '../shared/CTAButton'
 import { VideoCard } from '../shared/VideoCard'
+import { InstagramCard } from '../shared/InstagramCard'
 import { Monogram } from '../shared/Monogram'
 import { mapConfig } from '../../config/mapConfig'
 
@@ -77,7 +78,7 @@ export const GondaStreets = () => {
         </div>
         <div className="reels">
           {gondaStreetsReels.map((r) => (
-            <VideoCard key={r.id} item={r} ratio="9/16" />
+            r.instagram ? <InstagramCard key={r.id} item={r} /> : <VideoCard key={r.id} item={r} ratio="9/16" />
           ))}
         </div>
         <div className="center-cta">

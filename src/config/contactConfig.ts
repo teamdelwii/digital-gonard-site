@@ -23,7 +23,7 @@ export const contactConfig = {
   location: 'Gonda, Uttar Pradesh, India',
 
   instagram: {
-    gondaStreets: 'https://www.instagram.com/', // TODO: Gonda Streets profile URL
+    gondaStreets: 'https://www.instagram.com/gonda_streets/',
     digitalGonard: 'https://www.instagram.com/', // TODO: Digital Gonard profile URL
     delwii: 'https://www.instagram.com/', // TODO: Delwii profile URL
   },

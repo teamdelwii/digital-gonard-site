@@ -18,6 +18,8 @@ export type PortfolioItem = {
   poster?: string
   /** Real view count text, e.g. '1.2M views'. Empty = neutral placeholder label. */
   views?: string
+  /** Instagram reel URL — shows Instagram's official embed instead of an MP4. */
+  instagram?: string
   /** Placeholder tint used until a real video is added. */
   tint?: string
 }
@@ -27,27 +29,27 @@ export const gondaStreetsReels: PortfolioItem[] = [
     id: 'reel-01',
     label: 'REEL 01',
     title: "Gonda's Most Viral Moment",
-    src: '', // e.g. '/videos/reel-01.mp4'
-    poster: '',
-    views: '',
+    src: '',
+    instagram: 'https://www.instagram.com/gonda_streets/reel/DW1gukWjLBR/',
+    views: '13M views',
     tint: '#2a3a12',
   },
   {
     id: 'reel-02',
     label: 'REEL 02',
-    title: 'Discover Gonda',
-    src: '', // e.g. '/videos/reel-02.mp4'
-    poster: '',
-    views: '',
+    title: 'Ram Katha Event Promotion',
+    src: '',
+    instagram: 'https://www.instagram.com/gonda_streets/reel/DgUDWa1oJ8M/',
+    views: '266K views',
     tint: '#12263a',
   },
   {
     id: 'reel-03',
     label: 'REEL 03',
-    title: 'Gonda Business Spotlight',
-    src: '', // e.g. '/videos/reel-03.mp4'
-    poster: '',
-    views: '',
+    title: 'The American Waffle Co. — Launch Promo',
+    src: '',
+    instagram: 'https://www.instagram.com/gonda_streets/reel/DgWjqEwoYRJ/',
+    views: '43K views',
     tint: '#3a1f12',
   },
 ]
